@@ -155,3 +155,4 @@ payload = {
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 print(f"Wrote {OUT} — {games} SEA defensive games, {len(players)} player rows, {len(plays)} plays.")
+import runpy; runpy.run_path('scripts/fix_team.py')
