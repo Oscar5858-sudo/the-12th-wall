@@ -1,0 +1,8 @@
+CLOUDFLARE PAGES SETTINGS
+Framework preset: Vite (or None)
+Build command: npm run build
+Build output directory: dist
+Root directory: the-12th-wall (if this repository contains the outer folder)
+If the repository root directly contains package.json, leave Root directory blank.
+Environment variable: none required for this Vite build.
+The public/_redirects file is copied to dist/_redirects by Vite.
